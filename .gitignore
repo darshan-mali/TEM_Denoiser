@@ -1,0 +1,28 @@
+# Virtual environment
+temdenoiser/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Data
+data/
+
+# Checkpoints
+checkpoints/
+*.pth
+
+# Results
+results/
+test_results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

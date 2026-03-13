@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────
+# Training Configuration
+# Edit these values then run notebook 3
+# ─────────────────────────────────────────────
+
+# Data
+patch_size: 128
+stride: 64
+
+# Model
+num_layers: 7
+num_filters: 64
+
+# Training
+epochs: 50
+batch_size: 16
+learning_rate: 0.001
+lr_min: 0.000001
+weight_decay: 0.00001
+grad_clip: 1.0
+
+# Loss weights (must sum to 1.0)
+ssim_weight: 0.25 # SSIM captures structural/perceptual quality, but can be less stable early in training, changed from 0.85 to 0.70 to allow more influence from MSE
+mse_weight:  0.75 # MSE helps convergence and reduces outliers, but too much can lead to over-smoothing, changed from 0.15 to 0.30 to provide more influence on training
+
+# Scheduler: "cosine", "step", or "none"
+scheduler: cosine
+step_size: 30        # only used if scheduler: step
+step_gamma: 0.5      # only used if scheduler: step
